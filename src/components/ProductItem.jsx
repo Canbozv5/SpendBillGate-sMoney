@@ -65,18 +65,14 @@ function ProductItem({ product, money, items, setItems, setMoney }) {
         <button
           className="sell-btn"
           onClick={sellItem}
-          disabled={isSellDisabled} // Gereksinim 5
+          disabled={isSellDisabled}
         >
           Sell
         </button>
 
         <span className="count">{count}</span>
 
-        <button
-          className="buy-btn"
-          onClick={buyItem}
-          disabled={isBuyDisabled} // Gereksinim 6
-        >
+        <button className="buy-btn" onClick={buyItem} disabled={isBuyDisabled}>
           Buy
         </button>
       </div>
