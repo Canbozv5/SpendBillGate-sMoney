@@ -6,7 +6,7 @@ Bu proje, Bill Gates'in servetini harcama konsepti üzerine kurulu, etkileşimli
 
 📌 https://charming-beijinho-8e4f40.netlify.app/ 📌
 
-## 🚀 Genel Bakış ve Özellikler
+## Genel Bakış ve Özellikler
 
 Uygulama, temel React Hook'ları (`useState`) kullanarak state yönetimini gerçekleştirir ve aşağıdaki temel işlevleri sunar:
 
@@ -19,14 +19,14 @@ Uygulama, temel React Hook'ları (`useState`) kullanarak state yönetimini gerç
 - **Modern Tasarım:** Ürün kartları ve butonlar için şık, yeşil vurgulu bir arayüz sunulur.
 - **Duyarlı Ürün Listesi:** Ürünler, büyük ekranlarda **üçlü (3 sütunlu) grid** yapısında sergilenir.
 
-## 🛠️ Kullanılan Teknolojiler
+## Kullanılan Teknolojiler
 
 - **React:** Uygulamanın temelini oluşturan JavaScript kütüphanesi.
   - `useState` Hook'u ile bakiye ve sepet durumu yönetimi.
 - **JavaScript (ES6+):** Temel bileşen mantığı ve satın alma/satış fonksiyonlarının yazımı.
 - **CSS:** Temel stil, düzen ve responsive tasarım için (grid, flexbox).
 
-## 📂 Çalışma Mantığı / Dosya Yapısı
+## Çalışma Mantığı / Dosya Yapısı
 
 Projenin ana bileşenleri ve görevleri şunlardır:
 
